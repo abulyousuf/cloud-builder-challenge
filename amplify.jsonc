@@ -1,0 +1,8 @@
+{
+  "name": "uel-cloud-builder-challenge",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm test && npm run build",
+    "output_directory": "dist"
+  }
+}
